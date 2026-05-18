@@ -1,9 +1,5 @@
 #  Écomove – Comparateur d'Écomobilité
 
-![Écomove Banner](https://img.shields.io/badge/Écomove-Écomobilité-green?style=for-the-badge)
-![Status]([https://img.shields.io/badge/Status-En%20développement-yellow?style=for-the-badge](https://media.gettyimages.com/id/1204658131/fr/vectoriel/green-tick-et-confirm-icon-vector-design.jpg?s=612x612&w=0&k=20&c=WtKHnTTTu7QYe523axB2pugq6dJdk6GfqhH5MB39dAk=))
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
-
 > **Votre site comparateur de transport en commun écologique**  
 > Comparez les opérateurs RATP, TCL et RTM selon des indicateurs environnementaux clés.
 
